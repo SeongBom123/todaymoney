@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-23T14:50:43.995Z",
-  "asOfLabel": "2026-12-23 업데이트",
+  "updatedAt": "2026-12-24T14:48:36.217Z",
+  "asOfLabel": "2026-12-24 업데이트",
   "ticker": [
     {
       "label": "비트코인",
-      "value": "63,195,000",
-      "change": "-2.47%",
-      "direction": "down"
+      "value": "65,600,000",
+      "change": "+3.16%",
+      "direction": "up"
     },
     {
       "label": "이더리움",
-      "value": "2,029,000",
-      "change": "-2.78%",
-      "direction": "down"
+      "value": "2,116,000",
+      "change": "+2.72%",
+      "direction": "up"
     }
   ]
 }
