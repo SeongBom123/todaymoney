@@ -5,6 +5,8 @@ import type { FormattedQuote } from "./format.ts";
 // 하나라도 출처를 알 수 없는 숫자가 있으면 실패로 처리합니다.
 const norm = (s: string) => s.replace(/,/g, "").replace(/\.0+$/, "").replace(/(\.\d*?)0+$/, "$1");
 
+export const numbersIn = (text: string) => new Set((text.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map(norm));
+
 export function allowedNumbers(facts: MarketFacts, fq: FormattedQuote[]): Set<string> {
   const set = new Set<string>();
   const add = (s: string) => {
